@@ -11,5 +11,9 @@
   "flags": {
     "banner": false
   },
+  "on": [
+    "names",
+    "relay"
+  ],
   "lanternMap": "https://wickhollow-lanterns.teumteum-app.workers.dev"
 }
