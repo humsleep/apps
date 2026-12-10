@@ -15,5 +15,8 @@
     "names",
     "relay"
   ],
-  "lanternMap": "https://wickhollow-lanterns.teumteum-app.workers.dev"
+  "lanternMap": "https://wickhollow-lanterns.teumteum-app.workers.dev",
+  "kill": [
+    "hintLimit"
+  ]
 }
