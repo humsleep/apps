@@ -1,14 +1,14 @@
 # 새 앱을 이 사이트에 추가하는 절차 (Claude 세션용)
 
 > 다른 프로젝트의 Claude 세션이 이 파일을 읽고 그대로 따른다. 사람이 읽어도 된다.
-> 저장소: github.com/humsleep/apps · 로컬: `~/workspace/apps` · 게시 주소: `https://humsleep.github.io/apps/`
+> 저장소: github.com/humsleep/apps · 로컬: `/Volumes/PortableSSD/workspace/apps` · 게시 주소: `https://humsleep.github.io/apps/`
 
 ## 입력으로 받는 것
-- 앱 프로젝트 폴더 (예: `~/workspace/fcscope`)
+- 앱 프로젝트 폴더 (예: `/Volumes/PortableSSD/workspace/fcscope-web`)
 - app-id: 영문 소문자·하이픈 (예: `fcscope`, `ribatto`). 주소가 `https://humsleep.github.io/apps/<app-id>/` 가 되므로 **출시 후 바꾸지 않는다.**
 
 ## 0. 먼저 확인
-1. `~/workspace/apps` 에서 `git pull` 로 최신화.
+1. `/Volumes/PortableSSD/workspace/apps` 에서 `git pull` 로 최신화.
 2. `apps/<app-id>/` 가 이미 있으면 새로 만들지 말고 **갱신**만 한다.
 3. **앱에 이미 방침 주소가 있는지** 찾는다(앱 코드·스토어 문서에서 `privacy` 가 들어간 URL). 있으면 아래 중 하나로 처리한다.
    - **(가) 옛 주소가 GitHub Pages(`humsleep.github.io/<다른 저장소>/...`)**: 새 주소로 옮기고, 옛 저장소의 그 파일을
@@ -55,7 +55,7 @@
    다른 광고 네트워크를 쓰면 그 네트워크가 주는 줄을 추가한다.
 
 ## 4. 확인 → 게시
-1. 로컬 확인: `python3 -m http.server 8765 --directory ~/workspace` 후 `http://localhost:8765/apps/<app-id>/` 와
+1. 로컬 확인: `python3 -m http.server 8765 --directory /Volumes/PortableSSD/workspace` 후 `http://localhost:8765/apps/<app-id>/` 와
    `/privacy/` 를 모바일 폭에서 열어 링크·아이콘·표가 깨지지 않는지 본다.
 2. `git add -A && git commit -m "<app-id> 추가: 안내·개인정보처리방침" && git push`.
 3. 1~2분 뒤 실제 주소가 200 인지 `curl -I` 로 확인.

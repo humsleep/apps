@@ -27,7 +27,7 @@ boheme(GitHub `humsleep`)가 만든 앱들의 **공용** 안내 사이트. GitHu
 
 절차는 **`ADD_APP.md`** 에 있다. 앱 프로젝트의 Claude 세션에 이렇게 입력하면 된다:
 
-> `~/workspace/apps/ADD_APP.md` 절차대로 이 앱을 공용 안내 사이트에 추가해줘. app-id는 `<app-id>`.
+> `/Volumes/PortableSSD/workspace/apps/ADD_APP.md` 절차대로 이 앱을 공용 안내 사이트에 추가해줘. app-id는 `<app-id>`.
 
 ## 처음 한 번만: GitHub Pages 켜기
 
